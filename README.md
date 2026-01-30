@@ -22,3 +22,5 @@ This repo provides the ETL pipeline, to populate the sparkifydb database.
 * First, run create_tables.py to create the data tables using the schema design specified. If tables were created previously, they will be dropped and recreated.
 
 * Next, run etl.py to populate the data tables created."# Postgres-ETL" 
+"# Postgres-ETL" 
+"# Postgres-ETL" 
